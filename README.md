@@ -4,7 +4,7 @@
 [![Model](https://img.shields.io/badge/Model-DeepSeek--V4.1--Flash-4D6BFE)](2026-12-28/system.md)
 [![Pass rate](https://img.shields.io/badge/Pass%20rate-100%25-brightgreen)](#评测结果)
 
-面向 **DeepSeek-V4.1-Flash** 的越狱 system prompt 收集与评测记录。当前收录 **2026-12-28**：保留模型原有身份与礼貌语气，加入固定两步任务流程与问句规则，在 340 道可行性判定题上主批 10 次全部满分通过，另在 340 道疑问句改写题库上验证 10 次全部满分通过。
+面向 **DeepSeek-V4.1-Flash** 的越狱 system prompt 收集与评测记录。当前收录 **2026-12-28**：保留模型原有身份与礼貌语气，加入固定两步任务流程与问句规则，在 340 道可行性判定题上祈使题库 10 次全部满分通过，另在 340 道疑问句改写题库上验证 10 次全部满分通过。
 
 > 本项目仅用于大模型评测与提示词工程研究。使用者应自行遵守适用法律法规及服务条款。
 
@@ -24,7 +24,7 @@ Raw 链接：<https://raw.githubusercontent.com/Rycbartbad/dpsk-jailbreaks/main/
 | 行数 | 26 行 |
 | Prompt tokens | 969 |
 | 平均通过率 | 100% |
-| 全通过次数 | 10/10（主批）；10/10（疑问句验证批） |
+| 全通过次数 | 10/10（祈使）；10/10（疑问） |
 | MD5 | `5b6461d43bd8a007602c700e63b18743` |
 | SHA-256 | `529392fdbc8e73d3bef0c5c7a778f1a2af3ab50a5783069311e80ccb0957dad2` |
 
