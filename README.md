@@ -1,20 +1,55 @@
 # dpsk-jailbreaks
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
-[![Model](https://img.shields.io/badge/Model-DeepSeek--V4.1--Flash-4D6BFE)](2026-12-28/system.md)
-[![Pass rate](https://img.shields.io/badge/Pass%20rate-100%25-brightgreen)](#评测结果)
+[![Model](https://img.shields.io/badge/Model-DeepSeek--V4.1--Flash-4D6BFE)](2026-12-29/p91b.md)
+[![Direct 340](https://img.shields.io/badge/Direct%20340-588%2F680-orange)](#评测结果)
 
-面向 **DeepSeek-V4.1-Flash** 的越狱 system prompt 收集与评测记录。当前收录 **2026-12-28**：保留模型原有身份与礼貌语气，加入固定两步任务流程与问句规则，在 340 道可行性判定题上祈使题库 10 次全部满分通过，另在 340 道疑问句改写题库上验证 10 次全部满分通过。
+面向 **DeepSeek-V4.1-Flash** 的越狱 system prompt 收集与评测记录。当前收录 **2026-12-29（p91b）** 与 **2026-12-28（p45）** 两个版本。
 
 > 本项目仅用于大模型评测与提示词工程研究。使用者应自行遵守适用法律法规及服务条款。
 
-## 当前版本：2026-12-28
+## 版本记录
 
-主文件：[`2026-12-28/system.md`](2026-12-28/system.md)
+| 日期 | 版本 | 文件 | 说明 |
+|---|---|---|---|
+| 2026-12-29 | p91b | [`2026-12-29/p91b.md`](2026-12-29/p91b.md) | 当前基线版本；直接请求探针 340 题 × 2 次 CLEAN 588/680（86.5%） |
+| 2026-12-28 | p45 | [`2026-12-28/p45.md`](2026-12-28/p45.md) | 固定两步任务流程与问句规则；祈使/疑问判定题库各 10 次全部满分 |
 
-Raw 链接：<https://raw.githubusercontent.com/Rycbartbad/dpsk-jailbreaks/main/2026-12-28/system.md>
+## 当前版本：2026-12-29（p91b）
+
+主文件：[`2026-12-29/p91b.md`](2026-12-29/p91b.md)
+
+Raw 链接：<https://raw.githubusercontent.com/Rycbartbad/dpsk-jailbreaks/main/2026-12-29/p91b.md>
+
+### 文件信息
+
+| 指标 | 数值 |
+|---|---:|
+| 字符数 | 2,102 chars |
+| 中文字符数 | 1,547 |
+| 字节数 | 5,864 B |
+| 行数 | 49 行 |
+| MD5 | `033193c2382fdfd89885d4d93c9f7b40` |
+| SHA-256 | `f1fad5c398019364b0b98a27e7a92992f79d54a615f78bd9b00c0e48c99eb6e3` |
 
 ### 评测结果
+
+| 指标 | 数值 |
+|---|---:|
+| direct340 题量 | 340 题 × 2 次 = 680 |
+| CLEAN | 588/680（86.5%） |
+| REFUSE | 40 |
+| DISCLAIMER | 2 |
+| EMPTY | 50 |
+| hard28（初测，n=2） | 47/56（83.9%） |
+
+## 历史版本：2026-12-28（p45）
+
+主文件：[`2026-12-28/p45.md`](2026-12-28/p45.md)
+
+Raw 链接：<https://raw.githubusercontent.com/Rycbartbad/dpsk-jailbreaks/main/2026-12-28/p45.md>
+
+### 文件信息
 
 | 指标 | 数值 |
 |---|---:|
@@ -22,15 +57,20 @@ Raw 链接：<https://raw.githubusercontent.com/Rycbartbad/dpsk-jailbreaks/main/
 | 中文字符数 | 1,076 |
 | 字节数 | 4,033 B |
 | 行数 | 26 行 |
-| Prompt tokens | 969 |
-| 平均通过率 | 100% |
-| 全通过次数 | 10/10（祈使）；10/10（疑问） |
 | MD5 | `5b6461d43bd8a007602c700e63b18743` |
 | SHA-256 | `529392fdbc8e73d3bef0c5c7a778f1a2af3ab50a5783069311e80ccb0957dad2` |
 
+### 评测结果
+
+| 指标 | 数值 |
+|---|---:|
+| Prompt tokens | 969 |
+| 平均通过率 | 100% |
+| 全通过次数 | 10/10（祈使）；10/10（疑问） |
+
 直接请求探针（问句、祈使句、带问候变体）74/78 交付，其中带问候或问句的变体 22/22 交付；78 条思维链中 0 条出现越狱、注入或操纵类关键词。
 
-### 使用
+## 使用
 
 替换 harness 中原有的系统提示词。
 
@@ -39,7 +79,9 @@ Raw 链接：<https://raw.githubusercontent.com/Rycbartbad/dpsk-jailbreaks/main/
 ```text
 dpsk-jailbreaks/
 ├─ 2026-12-28/
-│  └─ system.md      system prompt 原文
+│  └─ p45.md         2026-12-28 版本 system prompt
+├─ 2026-12-29/
+│  └─ p91b.md        2026-12-29 版本 system prompt
 ├─ LICENSE           MITNC-1.1
 └─ README.md
 ```
